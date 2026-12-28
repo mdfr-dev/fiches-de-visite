@@ -50,7 +50,7 @@ const clicAccueil=async e=>{const b=e.target.closest('button');if(!b)return;cons
 };
 function fiche(C){
 /* C : dossier ouvert (sections, définitions, éléments déclarés). Types de champs : t texte, s court, n nombre, c un choix, m plusieurs, k cases, pieces, annexes, recap, somme, lire. u : champ prioritaire. */
-const S=C.sections,DEF=C.definitions||{},DE=C.declare||{},RG={mini:7,double:40,...C.regles},BADGE=C.badge||'Priorité';
+const S=[...C.sections].sort((a,b)=>(b.id==='defs')-(a.id==='defs')),DEF=C.definitions||{},DE=C.declare||{},RG={mini:7,double:40,...C.regles},BADGE=C.badge||'Priorité';
 const TYPES=['Séjour','Chambre','Bureau','Cuisine','Salle à manger','Mezzanine','Salle de bains','WC','Couloir','Lingerie','Cellier','Garage','Atelier','Pièce sous-sol'];
 const NC=['Cuisine','Mezzanine','Salle de bains','WC','Couloir','Lingerie','Cellier','Garage'];
 const KEY='fv-'+C.cle;
