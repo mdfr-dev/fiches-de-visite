@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Fiches de visite</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#be1730">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Visites">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-180.png">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="bar"><div class="w"><button class="b" id="home" hidden>Sommaire</button><div id="etat" role="status"></div></div></div>
+<main id="app"></main>
+<input type="file" id="fic" accept="image/*" multiple hidden><input type="file" id="dos" accept=".json,application/json" hidden>
+<div id="vis" role="dialog" aria-label="Photo" hidden></div>
+<script src="app.js"></script></body></html>

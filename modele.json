@@ -1,0 +1,1455 @@
+{
+ "type": "fiche-visite",
+ "v": 1,
+ "modele": "Standard",
+ "titre": "Fiche de visite",
+ "badge": "Priorité",
+ "regles": {
+  "mini": 7,
+  "double": 40
+ },
+ "declare": {},
+ "sections": [
+  {
+   "id": "libre",
+   "n": "Dictée libre",
+   "d": "Dictez tout ce que vous voyez, dans le désordre.",
+   "f": [
+    {
+     "id": "libre1",
+     "l": "Notes pendant la visite",
+     "t": "t",
+     "big": 1,
+     "h": "Extérieur, sous-sol, pièces, déclarations de l'assuré, mesures.",
+     "u": 0
+    },
+    {
+     "id": "libre2",
+     "l": "Suite des notes",
+     "t": "t",
+     "big": 1,
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "arrivee",
+   "n": "Arrivée et personnes",
+   "d": "À remplir en arrivant.",
+   "f": [
+    {
+     "id": "presents",
+     "l": "Personnes présentes",
+     "t": "t",
+     "h": "Nom, qualité, téléphone de chacun.",
+     "u": 0
+    },
+    {
+     "id": "expert_as",
+     "l": "Expert d'assuré",
+     "t": "c",
+     "o": [
+      "Aucun",
+      "Mandaté",
+      "Envisagé"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "meteo",
+     "l": "Météo au moment du sinistre",
+     "t": "c",
+     "o": [
+      "Calme",
+      "Orage ou foudre",
+      "Vent fort"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "cles",
+     "l": "Accès au site après la visite",
+     "t": "t",
+     "h": "Qui a les clés, téléphone, qui peut ouvrir aux entreprises.",
+     "u": 0
+    },
+    {
+     "id": "famille",
+     "l": "Situation familiale et foyer",
+     "t": "t",
+     "h": "Marié, pacsé ou seul, nombre d'occupants, enfants et âges.",
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "sinistre",
+   "n": "Circonstances",
+   "d": "Récit de l'assuré.",
+   "f": [
+    {
+     "id": "heure",
+     "l": "Heure du sinistre",
+     "t": "s",
+     "u": 1
+    },
+    {
+     "id": "decouverte",
+     "l": "Découverte du feu",
+     "t": "t",
+     "u": 1,
+     "h": "Qui, où étaient les occupants, bruit, odeur, fumée, dernier passage dans le local."
+    },
+    {
+     "id": "courant",
+     "l": "Courant avant et après",
+     "t": "t",
+     "h": "Coupure avant le feu, disjoncteur déclenché, qui a coupé et quand.",
+     "u": 0
+    },
+    {
+     "id": "anomalies",
+     "l": "Anomalies électriques avant le sinistre",
+     "t": "c",
+     "o": [
+      "Aucune signalée",
+      "Oui"
+     ],
+     "p": 1,
+     "h": "Déclenchements, échauffement, odeur, grésillement.",
+     "u": 0
+    },
+    {
+     "id": "extinction",
+     "l": "Extinction",
+     "t": "m",
+     "o": [
+      "Occupants",
+      "Pompiers",
+      "Éteint seul",
+      "Autre"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "pompiers",
+     "l": "Intervention des pompiers",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "p": 1,
+     "h": "Heure d'arrivée et de départ, moyens, consignes.",
+     "u": 0
+    },
+    {
+     "id": "reseau",
+     "l": "Passage du gestionnaire de réseau",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "p": 1,
+     "h": "Date, ce qui a été fait, référence, matériel déposé.",
+     "u": 0
+    },
+    {
+     "id": "gendarmes",
+     "l": "Gendarmerie ou police",
+     "t": "c",
+     "o": [
+      "Non",
+      "Passage",
+      "Plainte"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "temoins",
+     "l": "Témoins et voisins",
+     "t": "t",
+     "h": "Déclarations, voisins ayant subi une coupure ou une surtension.",
+     "u": 0
+    },
+    {
+     "id": "issues",
+     "l": "Issues au moment du sinistre",
+     "t": "c",
+     "o": [
+      "Fermées",
+      "Ouvertes",
+      "Effraction"
+     ],
+     "p": 1,
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "origine",
+   "n": "Départ du feu",
+   "d": "Zone de départ et éléments à conserver.",
+   "f": [
+    {
+     "id": "local",
+     "l": "Local de départ",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Garage",
+      "Sous-sol",
+      "Cuisine",
+      "Séjour",
+      "Chambre",
+      "Combles",
+      "Extérieur",
+      "Autre"
+     ],
+     "p": 1,
+     "h": "Pièce ou zone de départ."
+    },
+    {
+     "id": "amont",
+     "l": "Zone la plus dégradée",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Amont : branchement ou compteur",
+      "Disjoncteur de branchement",
+      "Aval : tableau ou circuits",
+      "Raccordement photovoltaïque",
+      "Non déterminé"
+     ],
+     "p": 1
+    },
+    {
+     "id": "tableau",
+     "l": "Tableau électrique",
+     "t": "t",
+     "h": "Emplacement, marque, âge, état, points de fusion, traces d'arc, position des appareils.",
+     "u": 0
+    },
+    {
+     "id": "compteur",
+     "l": "Compteur et disjoncteur de branchement",
+     "t": "t",
+     "h": "Emplacement, Linky ou ancien, calibre, état, plombage.",
+     "u": 0
+    },
+    {
+     "id": "gradient",
+     "l": "Gradient et propagation",
+     "t": "t",
+     "h": "Point le plus atteint, sens des fumées, hauteur des dépôts, plancher haut.",
+     "u": 0
+    },
+    {
+     "id": "eau",
+     "l": "Canalisations d'eau touchées",
+     "t": "c",
+     "o": [
+      "Constatées",
+      "Non constatées"
+     ],
+     "p": 1,
+     "h": "Matière, distance au tableau, zone inondée.",
+     "u": 0
+    },
+    {
+     "id": "conserve",
+     "l": "Matériel conservé en l'état",
+     "t": "c",
+     "o": [
+      "Oui, en place",
+      "Déposé et conservé",
+      "Non"
+     ],
+     "p": 1,
+     "h": "Tableau, compteur, disjoncteur, câbles. Où et par qui.",
+     "u": 0
+    },
+    {
+     "id": "rcci",
+     "l": "Recherche de cause par un RCCI",
+     "t": "c",
+     "o": [
+      "Utile",
+      "Inutile",
+      "À décider"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "constat",
+     "l": "Constatations",
+     "t": "t",
+     "u": 1,
+     "big": 1,
+     "h": "Texte à reprendre dans le rapport."
+    }
+   ]
+  },
+  {
+   "id": "causes",
+   "n": "Causes possibles",
+   "d": "Une touche par cause, une précision si besoin.",
+   "f": [
+    {
+     "id": "u_ctxt",
+     "l": "Cause en une phrase",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "ca_elec",
+     "l": "Électrique",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "ca_chaud",
+     "l": "Travaux par points chauds",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "h": "Soudure, meulage, décapage récents.",
+     "u": 0
+    },
+    {
+     "id": "ca_chauf",
+     "l": "Appareil de chauffage",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "h": "Insert, cheminée, four, chaudière.",
+     "u": 0
+    },
+    {
+     "id": "ca_megot",
+     "l": "Mégots, briquets, bougies",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "h": "Fumeurs, bougies, cendres.",
+     "u": 0
+    },
+    {
+     "id": "ca_meca",
+     "l": "Échauffement mécanique",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "h": "Moteur, pompe, congélateur, électroménager.",
+     "u": 0
+    },
+    {
+     "id": "ca_enfant",
+     "l": "Enfant non surveillé",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "ca_batt",
+     "l": "Batteries ou appareils en charge",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "ca_foudre",
+     "l": "Foudre ou surtension",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "ca_volont",
+     "l": "Acte volontaire",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "h": "Effraction, foyers multiples, accélérant.",
+     "u": 0
+    },
+    {
+     "id": "ca_vehic",
+     "l": "Véhicule ou borne de recharge",
+     "t": "c",
+     "o": [
+      "Écartée",
+      "Possible",
+      "Retenue"
+     ],
+     "p": 1,
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "pieces",
+   "n": "Pièces et surfaces",
+   "d": "Relevé réel, pièce par pièce.",
+   "f": [
+    {
+     "id": "pieces",
+     "l": "Relevé des pièces",
+     "t": "pieces",
+     "u": 1
+    },
+    {
+     "id": "annexes",
+     "l": "Relevé des annexes",
+     "t": "annexes",
+     "u": 1,
+     "h": "Tout bâtiment ou abri à la même adresse. L'application indique s'il compte."
+    },
+    {
+     "id": "hab",
+     "l": "Surface habitable totale",
+     "t": "n",
+     "un": "m²",
+     "u": 1
+    },
+    {
+     "id": "ssol",
+     "l": "Surface du sous-sol",
+     "t": "n",
+     "un": "m²",
+     "u": 0
+    },
+    {
+     "id": "niveaux",
+     "l": "Description par niveau",
+     "t": "t",
+     "h": "Sous-sol, rez-de-chaussée, étage : pièces et dégagements.",
+     "u": 0
+    },
+    {
+     "id": "pv",
+     "l": "Installation photovoltaïque",
+     "t": "c",
+     "o": [
+      "Aucune",
+      "Toiture",
+      "Au sol",
+      "Kit à brancher"
+     ],
+     "p": 1,
+     "h": "Puissance, date de pose, installateur, onduleur, raccordement, revente, fixé à demeure ou non.",
+     "u": 0
+    },
+    {
+     "id": "piscine",
+     "l": "Piscine, spa ou jacuzzi",
+     "t": "m",
+     "o": [
+      "Aucun",
+      "Piscine enterrée",
+      "Piscine hors sol",
+      "Spa extérieur",
+      "Spa intérieur"
+     ],
+     "p": 1,
+     "h": "Fixé à demeure ou démontable, abri, dimensions.",
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "risque",
+   "n": "Vérification du risque",
+   "d": "Risque constaté sur place.",
+   "f": [
+    {
+     "id": "usage",
+     "l": "Usage du risque",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Résidence principale",
+      "Résidence secondaire",
+      "Location",
+      "Professionnel",
+      "Inoccupé"
+     ]
+    },
+    {
+     "id": "annee",
+     "l": "Année d'achèvement",
+     "t": "s",
+     "u": 1
+    },
+    {
+     "id": "permis",
+     "l": "Permis de construire",
+     "t": "c",
+     "o": [
+      "Avant le 01/07/1997",
+      "Après le 01/07/1997",
+      "Inconnu"
+     ],
+     "p": 1,
+     "h": "Conditionne le repérage amiante.",
+     "u": 0
+    },
+    {
+     "id": "dur_c",
+     "l": "Matériaux durs, construction",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "<50 %",
+      "50-75 %",
+      "75-90 %",
+      ">90 %"
+     ]
+    },
+    {
+     "id": "dur_t",
+     "l": "Matériaux durs, couverture",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "<50 %",
+      "50-75 %",
+      "75-90 %",
+      ">90 %"
+     ]
+    },
+    {
+     "id": "inocc",
+     "l": "Jours d'inoccupation par an",
+     "t": "n",
+     "u": 1,
+     "un": "jours"
+    },
+    {
+     "id": "autbat",
+     "l": "Autres bâtiments à la même adresse, non désignés au contrat",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "p": 1
+    },
+    {
+     "id": "conf",
+     "l": "Conformité du risque",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Oui",
+      "Non",
+      "Non vérifié"
+     ],
+     "p": 1
+    },
+    {
+     "id": "obsr",
+     "l": "Observations sur le risque",
+     "t": "t",
+     "u": 1
+    }
+   ]
+  },
+  {
+   "id": "releve",
+   "n": "Relevé de risque",
+   "d": "Déclaré et constaté, à faire valider pendant la visite.",
+   "f": [
+    {
+     "id": "typelog",
+     "l": "Type de logement",
+     "t": "c",
+     "o": [
+      "Maison individuelle",
+      "Immeuble",
+      "Appartement",
+      "Meublé",
+      "Autre"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "occup",
+     "l": "Type d'occupation",
+     "t": "c",
+     "o": [
+      "Propriétaire occupant",
+      "Propriétaire non occupant",
+      "Locataire",
+      "Usufruitier",
+      "Autre"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "renov",
+     "l": "Dernière rénovation majeure",
+     "t": "s",
+     "h": "Année et nature. L'année de construction se saisit dans « Vérification du risque ».",
+     "u": 0
+    },
+    {
+     "id": "dec_pieces",
+     "l": "Déclaré : pièces principales",
+     "t": "n",
+     "un": "pièces",
+     "u": 0
+    },
+    {
+     "id": "dec_annexes",
+     "l": "Déclaré : annexes, surface maximale",
+     "t": "n",
+     "un": "m²",
+     "u": 0
+    },
+    {
+     "id": "dec_usage",
+     "l": "Déclaré : usage",
+     "t": "s",
+     "u": 0
+    },
+    {
+     "id": "dec_pv",
+     "l": "Déclaré : photovoltaïque",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "u": 0
+    },
+    {
+     "id": "dec_piscine",
+     "l": "Déclaré : piscine ou spa",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "u": 0
+    },
+    {
+     "id": "recap",
+     "l": "Déclaré et constaté",
+     "t": "recap",
+     "u": 0
+    },
+    {
+     "id": "croquis",
+     "l": "Plan ou croquis",
+     "t": "c",
+     "o": [
+      "Fait",
+      "À faire"
+     ],
+     "p": 1,
+     "h": "Dessinez-le sur papier et photographiez-le. Cotes, usage des pièces, limite de la cuisine ouverte, annexes.",
+     "u": 0
+    },
+    {
+     "id": "signe",
+     "l": "Relevé de risque",
+     "t": "c",
+     "o": [
+      "Signée",
+      "Refus de signer",
+      "À signer plus tard"
+     ],
+     "p": 1,
+     "h": "Faites signer sur place, puis photographiez la fiche.",
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "defs",
+   "n": "Définitions contractuelles",
+   "d": "Repères généraux. Les conditions du contrat prévalent toujours.",
+   "f": [
+    {
+     "id": "lire",
+     "l": "",
+     "t": "lire",
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "constr",
+   "n": "Construction et équipements",
+   "d": "Description des lots techniques du rapport.",
+   "f": [
+    {
+     "id": "murs",
+     "l": "Murs porteurs",
+     "t": "m",
+     "o": [
+      "Parpaing",
+      "Brique",
+      "Pierre",
+      "Béton",
+      "Ossature bois"
+     ],
+     "p": 1,
+     "h": "Épaisseur, isolation, enduit.",
+     "u": 0
+    },
+    {
+     "id": "planch",
+     "l": "Plancher de la zone sinistrée",
+     "t": "c",
+     "o": [
+      "Dalle pleine",
+      "Poutrelles et hourdis",
+      "Prédalle",
+      "Bois",
+      "Non identifié"
+     ],
+     "p": 1,
+     "h": "Épaisseur, sous-face, armatures visibles.",
+     "u": 0
+    },
+    {
+     "id": "planch2",
+     "l": "Autres planchers",
+     "t": "s",
+     "u": 0
+    },
+    {
+     "id": "charp",
+     "l": "Charpente",
+     "t": "c",
+     "o": [
+      "Fermettes",
+      "Traditionnelle",
+      "Métallique"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "couv",
+     "l": "Couverture",
+     "t": "m",
+     "o": [
+      "Ardoise",
+      "Tuile",
+      "Fibrociment",
+      "Bac acier",
+      "Zinc"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "chauff",
+     "l": "Chauffage et eau chaude",
+     "t": "m",
+     "o": [
+      "Électrique",
+      "Pompe à chaleur",
+      "Gaz",
+      "Fioul",
+      "Bois ou granulés",
+      "Ballon électrique",
+      "Ballon thermodynamique"
+     ],
+     "p": 1,
+     "h": "Où sont la chaudière et le ballon.",
+     "u": 0
+    },
+    {
+     "id": "insert",
+     "l": "Insert ou poêle",
+     "t": "c",
+     "o": [
+      "Aucun",
+      "Insert",
+      "Poêle",
+      "Cheminée ouverte"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "menuis",
+     "l": "Menuiseries",
+     "t": "m",
+     "o": [
+      "PVC",
+      "Aluminium",
+      "Bois",
+      "Double vitrage",
+      "Simple vitrage",
+      "Volets roulants"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "elec",
+     "l": "Électricité",
+     "t": "c",
+     "o": [
+      "Monophasé",
+      "Triphasé"
+     ],
+     "p": 1,
+     "h": "Âge de l'installation, dernière intervention et par qui.",
+     "u": 0
+    },
+    {
+     "id": "detec",
+     "l": "Détecteur de fumée",
+     "t": "c",
+     "o": [
+      "Présent, a fonctionné",
+      "Présent, muet",
+      "Absent"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "alarme",
+     "l": "Alarme intrusion",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "extinc",
+     "l": "Extincteur ou autre moyen de lutte",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "assain",
+     "l": "Assainissement",
+     "t": "c",
+     "o": [
+      "Collectif",
+      "Individuel"
+     ],
+     "u": 0
+    },
+    {
+     "id": "entret",
+     "l": "État d'entretien",
+     "t": "c",
+     "o": [
+      "Bon",
+      "Moyen",
+      "Mauvais"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "travaux",
+     "l": "Travaux récents",
+     "t": "t",
+     "h": "Surtout électricité et photovoltaïque : nature, date, entreprise, facture, assureur.",
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "mesures",
+   "n": "Mesures conservatoires",
+   "d": "Ce qui est en place et ce qui reste à faire.",
+   "f": [
+    {
+     "id": "u_mes",
+     "l": "Mesures conservatoires",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Prises",
+      "À prendre",
+      "Néant"
+     ]
+    },
+    {
+     "id": "etais",
+     "l": "Étais",
+     "t": "t",
+     "u": 1,
+     "h": "Qui, quand, nombre, appui, suffisants ou non, facture."
+    },
+    {
+     "id": "mes_a",
+     "l": "À engager",
+     "t": "m",
+     "u": 1,
+     "o": [
+      "Contrôle de l'étaiement",
+      "Avis bureau d'études structure",
+      "Consignation électrique",
+      "Coupure et purge de l'eau",
+      "Assèchement",
+      "Décontamination des suies",
+      "Recherche d'amiante",
+      "Fermeture provisoire",
+      "Hors gel",
+      "Gardiennage"
+     ],
+     "p": 1,
+     "h": "Entreprise et coût connu."
+    },
+    {
+     "id": "acces",
+     "l": "Zones interdites ou dangereuses",
+     "t": "t",
+     "u": 0
+    },
+    {
+     "id": "assist",
+     "l": "Assistance de l'assureur mobilisée",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "p": 1,
+     "h": "Hébergement, vigile, nettoyage.",
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "dommages",
+   "n": "Dommages",
+   "d": "Par corps d'état. Dites la pièce, les quantités, à nettoyer ou à remplacer.",
+   "f": [
+    {
+     "id": "d_go",
+     "l": "Gros œuvre et planchers",
+     "t": "t",
+     "u": 1,
+     "h": "Fissures, flèche, éclats, armatures."
+    },
+    {
+     "id": "d_char",
+     "l": "Charpente et couverture",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "d_clo",
+     "l": "Cloisons, plafonds, isolation",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "d_men",
+     "l": "Menuiseries",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "d_plo",
+     "l": "Plomberie et chauffage",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "d_ele",
+     "l": "Électricité",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "d_sol",
+     "l": "Sols",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "d_emb",
+     "l": "Peintures et embellissements",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "d_ext",
+     "l": "Photovoltaïque, piscine, extérieurs, annexe",
+     "t": "t",
+     "u": 1
+    },
+    {
+     "id": "d_sain",
+     "l": "Pièces sans dommage apparent",
+     "t": "t",
+     "u": 0
+    },
+    {
+     "id": "d_cont",
+     "l": "Contenu sinistré",
+     "t": "t",
+     "u": 1,
+     "h": "Pièce par pièce : gros électroménager, meubles, textiles, outillage, âge."
+    },
+    {
+     "id": "d_pro",
+     "l": "Biens professionnels ou objets précieux",
+     "t": "c",
+     "o": [
+      "Aucun",
+      "Oui"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "habit",
+     "l": "Maison habitable",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non",
+      "Partiellement"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "reloge",
+     "l": "Relogement",
+     "t": "t",
+     "u": 1,
+     "h": "Durée prévisible, solution trouvée, coût, animaux."
+    }
+   ]
+  },
+  {
+   "id": "resp",
+   "n": "Responsabilité et recours",
+   "d": "Première analyse, à confirmer.",
+   "f": [
+    {
+     "id": "r_resp",
+     "l": "Responsable",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Aucune à ce stade",
+      "Un tiers",
+      "L'assuré",
+      "À déterminer"
+     ]
+    },
+    {
+     "id": "r_fond",
+     "l": "Suite envisagée",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Pas de recours",
+      "Amiable",
+      "Judiciaire",
+      "À étudier"
+     ]
+    },
+    {
+     "id": "r_rec",
+     "l": "Recours",
+     "t": "m",
+     "u": 1,
+     "o": [
+      "Néant",
+      "À exercer",
+      "À subir"
+     ]
+    },
+    {
+     "id": "r_tiers",
+     "l": "Tiers à mettre en cause",
+     "t": "t",
+     "u": 1,
+     "h": "Électricien, installateur photovoltaïque, gestionnaire de réseau, fabricant : nom, adresse, assureur, police."
+    },
+    {
+     "id": "r_domt",
+     "l": "Dommages à des tiers",
+     "t": "c",
+     "o": [
+      "Aucun",
+      "Oui"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "r_just",
+     "l": "Raisonnement en quelques mots",
+     "t": "t",
+     "u": 1
+    }
+   ]
+  },
+  {
+   "id": "contrat",
+   "n": "Propriété et contrat",
+   "d": "Propriété, antécédents et valeur.",
+   "f": [
+    {
+     "id": "acq",
+     "l": "Date et prix d'acquisition",
+     "t": "s",
+     "h": "Avec notaire si possible.",
+     "u": 0
+    },
+    {
+     "id": "coprop",
+     "l": "Autre propriétaire",
+     "t": "c",
+     "o": [
+      "Non",
+      "Conjoint",
+      "Indivision",
+      "SCI"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "entree",
+     "l": "Date d'entrée dans les lieux",
+     "t": "s",
+     "u": 0
+    },
+    {
+     "id": "pret",
+     "l": "Prêt immobilier en cours",
+     "t": "c",
+     "o": [
+      "Aucun",
+      "Oui"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "assprec",
+     "l": "Assureur précédent",
+     "t": "t",
+     "h": "Compagnie, date de fin, motif du changement.",
+     "u": 0
+    },
+    {
+     "id": "antec",
+     "l": "Sinistres antérieurs",
+     "t": "c",
+     "o": [
+      "Aucun",
+      "Oui"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "cumul",
+     "l": "Autre assurance sur le même risque",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "p": 1,
+     "u": 0
+    },
+    {
+     "id": "terrain",
+     "l": "Surface du terrain",
+     "t": "n",
+     "un": "m²",
+     "u": 0
+    },
+    {
+     "id": "cadastre",
+     "l": "Section et parcelle",
+     "t": "s",
+     "u": 0
+    },
+    {
+     "id": "vlocat",
+     "l": "Valeur locative",
+     "t": "n",
+     "un": "€ par mois",
+     "u": 0
+    },
+    {
+     "id": "vvenale",
+     "l": "Valeur vénale, éléments",
+     "t": "t",
+     "h": "Prix de vente voisins, état, environnement, estimation récente.",
+     "u": 0
+    },
+    {
+     "id": "tva",
+     "l": "TVA récupérée par l'assuré",
+     "t": "c",
+     "o": [
+      "Oui",
+      "Non"
+     ],
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "ipv",
+   "n": "Conclusion et estimation",
+   "d": "Synthèse de la visite.",
+   "f": [
+    {
+     "id": "gar",
+     "l": "Garantie",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Acquise",
+      "Non acquise",
+      "À confirmer"
+     ],
+     "p": 1
+    },
+    {
+     "id": "est",
+     "l": "Estimation prévisionnelle TTC",
+     "t": "somme",
+     "u": 1,
+     "o": [
+      [
+       "e_bat",
+       "Bâtiment"
+      ],
+      [
+       "e_cont",
+       "Contenu"
+      ],
+      [
+       "e_frais",
+       "Frais"
+      ]
+     ]
+    },
+    {
+     "id": "attente",
+     "l": "Éléments en attente",
+     "t": "m",
+     "u": 1,
+     "o": [
+      "Résultats des mesures conservatoires",
+      "État des pertes et justificatifs",
+      "Devis",
+      "Pièces administratives",
+      "Autres"
+     ],
+     "p": 1
+    },
+    {
+     "id": "suite",
+     "l": "Suite à donner",
+     "t": "c",
+     "u": 1,
+     "o": [
+      "Nouvelle visite",
+      "Attente de pièces",
+      "Clôture"
+     ],
+     "p": 1
+    },
+    {
+     "id": "acompte",
+     "l": "Acompte",
+     "t": "c",
+     "o": [
+      "Non demandé",
+      "Demandé"
+     ],
+     "p": 1,
+     "h": "Montant et motif.",
+     "u": 0
+    },
+    {
+     "id": "comm_i",
+     "l": "Commentaire",
+     "t": "t",
+     "u": 1,
+     "big": 1
+    },
+    {
+     "id": "confid",
+     "l": "Observations hors rapport",
+     "t": "t",
+     "u": 1
+    }
+   ]
+  },
+  {
+   "id": "docs",
+   "n": "Pièces à obtenir",
+   "d": "Cochez ce que vous avez reçu. Photographier un document coche la ligne.",
+   "f": [
+    {
+     "id": "docs",
+     "l": "Documents reçus",
+     "t": "k",
+     "o": [
+      "Pièce d'identité",
+      "Titre de propriété ou attestation de moins de 3 mois",
+      "Factures d'électricité et dernière intervention",
+      "Dossier photovoltaïque : facture, Consuel, contrat de revente",
+      "Facture des étais",
+      "Attestation des pompiers",
+      "Relevé d'information de l'assureur précédent",
+      "Taxe foncière",
+      "Plans ou permis de construire",
+      "Diagnostics de l'achat (amiante, électricité)",
+      "Tableau d'amortissement du prêt",
+      "Fiche de relevé de risque signée",
+      "État de pertes remis à l'assuré"
+     ],
+     "u": 0
+    },
+    {
+     "id": "docs_n",
+     "l": "Pièces promises et date",
+     "t": "t",
+     "u": 0
+    }
+   ]
+  },
+  {
+   "id": "photos",
+   "n": "Photos à faire",
+   "d": "Ajouter une photo coche la ligne.",
+   "f": [
+    {
+     "id": "ph",
+     "l": "Prises de vue",
+     "t": "k",
+     "o": [
+      "Façade principale",
+      "Façade arrière",
+      "Environnement et accès",
+      "Couverture",
+      "Accès garage ou sous-sol",
+      "Arrivée électrique et coffret",
+      "Vue d'ensemble du local de départ",
+      "Tableau électrique, ensemble",
+      "Tableau, gros plans et points de fusion",
+      "Compteur et disjoncteur de branchement",
+      "Étiquettes et numéros de série",
+      "Canalisations d'eau percées",
+      "Lingerie, vue générale",
+      "Sous-face du plancher béton",
+      "Étais",
+      "Fissures ou armatures apparentes",
+      "Chambre au-dessus, sol",
+      "Chambre au-dessus, murs et plafond",
+      "Escalier et circulations",
+      "Autres locaux enfumés",
+      "Pièce de vie",
+      "Cuisine",
+      "Chaque autre pièce, même saine",
+      "Panneaux, onduleur et coupures photovoltaïques",
+      "Piscine ou spa",
+      "Annexe",
+      "Contenu, vues d'ensemble",
+      "Contenu, étiquettes des appareils",
+      "Détecteur de fumée",
+      "Fiche de relevé signée",
+      "Façade latérale gauche",
+      "Façade latérale droite",
+      "Plan ou croquis du risque"
+     ],
+     "u": 0
+    }
+   ]
+  }
+ ],
+ "definitions": {
+  "pp": [
+   "Pièce principale",
+   "En général, une pièce de vie au-dessus d'une surface minimale fixée par le contrat. Cuisine, salle de bains, WC, couloir et garage ne sont le plus souvent pas comptés.",
+   "À vérifier au contrat"
+  ],
+  "ann": [
+   "Annexe ou dépendance",
+   "En général, une construction séparée de la maison, non aménagée en habitation. Le mode de calcul de la surface varie selon le contrat.",
+   "À vérifier au contrat"
+  ],
+  "vet": [
+   "Vétusté",
+   "Perte de valeur d'un bien due à l'usage ou à l'âge. Sa prise en charge dépend du contrat.",
+   "À vérifier au contrat"
+  ]
+ }
+}
